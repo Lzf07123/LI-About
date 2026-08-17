@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+
+# 日志
+*.log
+logs/
+
+# 环境变量与密钥（保留 .env.example）
+.env
+.env.*
+.envrc
+!.env.example
+
+# 本地工作区
+.worktrees/
+
+# Node / 前端构建（Li&Blog 启用时）
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+
+# 其他
+Thumbs.db
