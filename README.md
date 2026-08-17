@@ -16,6 +16,7 @@
 
 **项目实践**
 
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -24,7 +25,15 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![WebSocket](https://img.shields.io/badge/WebSocket-4A4A55)](https://websockets.spec.whatwg.org/)
 [![WebRTC](https://img.shields.io/badge/WebRTC-333333)](https://webrtc.org/)
+
+**格式与工具**
+
 [![Markdown](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white)](https://daringfireball.net/projects/markdown/)
+[![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white)](https://www.json.org/json-en.html)
+[![YAML](https://img.shields.io/badge/YAML-CB171E)](https://yaml.org/)
+[![Dify](https://img.shields.io/badge/Dify-0D7CFF)](https://dify.ai/)
+[![Networking](https://img.shields.io/badge/Networking-4A4A55)](https://en.wikipedia.org/wiki/Computer_network)
+[![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)](https://www.ansible.com/)
 
 ## 目录
 
@@ -56,6 +65,10 @@
 | 编排 | Kubernetes 单节点/集群部署经验 |
 | 网络 | 掌握网络知识原理 |
 | 脚本 | Shell / Python 脚本编写，学习中 |
+| Git | 版本控制基本使用（提交、分支、推送、合并） |
+| 格式 | Markdown / JSON / YAML 日常使用 |
+| 自动化 | Ansible 基础使用，学习中 |
+| LLM 应用 | Dify 使用中 |
 
 ## 项目
 
