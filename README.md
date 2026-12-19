@@ -1,94 +1,37 @@
 # 黎智锋 · Li&About
 
-> 计算机专业学生 | 容器云与私有云学习者 | Li& 系列项目作者
-
-![Status](https://img.shields.io/badge/status-active-brightgreen)
-![Role](https://img.shields.io/badge/role-student-blue)
-![Focus](https://img.shields.io/badge/focus-container%20cloud%20%2F%20private%20cloud-orange)
+你好，我是黎智锋，一名计算机专业学生。我用家庭实验室学习云计算运维，重点是 Linux、自动化交付和 Kubernetes。我习惯先把环境搭起来，再验证配置、记录故障和解决方法。
 
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](https://www.linux.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)](https://kubernetes.io/)
-[![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
-[![Markdown](https://img.shields.io/badge/Markdown-000000?logo=markdown&logoColor=white)](https://daringfireball.net/projects/markdown/)
-[![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white)](https://www.json.org/json-en.html)
-[![YAML](https://img.shields.io/badge/YAML-CB171E)](https://yaml.org/)
-[![Dify](https://img.shields.io/badge/Dify-0D7CFF)](https://dify.ai/)
-[![Networking](https://img.shields.io/badge/Networking-4A4A55)](https://en.wikipedia.org/wiki/Computer_network)
 [![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)](https://www.ansible.com/)
 
-## 目录
+## 技能与实践
 
-- [关于我](#关于我)
-- [技能栈](#技能栈)
-- [项目](#项目)
-- [当前目标](#当前目标)
-- [路线图](#路线图)
-- [仓库结构](#仓库结构)
-- [许可](#许可)
-
-## 关于我
-
-你好，我是黎智锋，计算机专业学生。我正在自学容器云与私有云，备战省赛，目标是 6 个月内达到就业级，省赛拿奖并为求职就业铺路。
-
-| 项目 | 内容 |
+| 领域 | 实践基础 |
 | --- | --- |
-| 身份 | 计算机专业学生 |
-| 方向 | 容器云 / 私有云 / Shell / Python 脚本编写 |
-| 方式 | 实践驱动、项目式学习 |
-| 目标 | 省赛拿奖 + 求职就业 |
+| Linux 与脚本 | 具备 RHCSA 水平的 Linux 管理基础，使用 Shell，继续练习 Python |
+| 容器与编排 | 用 Docker Compose 做过容器化部署，搭建过 Kubernetes 实验集群 |
+| 虚拟化与网络 | 使用 Proxmox VE，实践过 VLAN 分区、LACP 聚合与 ACL 隔离 |
+| 自动化与协作 | 练习过 Ansible，使用 Git，掌握 Markdown、JSON 和 YAML |
 
-## 技能栈
+## 家庭实验室
 
-| 领域 | 内容 |
-| --- | --- |
-| Linux | 系统基本使用，具备基础操作能力 |
-| 容器 | Docker 基础使用，做过简单容器化部署练习 |
-| 编排 | Kubernetes 单节点/集群部署经验 |
-| 网络 | 掌握网络知识原理 |
-| 脚本 | Shell / Python 脚本编写，学习中 |
-| Git | 版本控制基本使用（提交、分支、推送、合并） |
-| 格式 | Markdown / JSON / YAML 日常使用 |
-| 自动化 | Ansible 基础使用，学习中 |
-| LLM 应用 | Dify 使用中 |
+- **已完成：** 使用 128 GB 内存的 Proxmox VE 服务器搭建实验环境；完成无线、有线、管理、业务和存储五区划分，四口 LACP 协商成功，管理、业务和存储网默认隔离。
+- **待验收：** 验证链路故障切换，以及跨网段 ACL 的默认拒绝和按需放行。
+- **当前在做：** 用 Rocky Linux 10 与 Cloud-init 制作标准虚拟机模板。克隆后检查主机名、网络配置和 SSH 公钥，目标是 5 分钟内交付一台可用的实验虚拟机。
 
-## 项目
+## 学习路线
 
-| 项目 | 简介 | 技术栈 | 状态 |
-| --- | --- | --- | --- |
-| [Li&Pass](https://github.com/Lzf07123/Li-Pass) | 统一登录门户，OIDC/OAuth2 单点登录 | FastAPI · React · PostgreSQL · Redis · Docker | 里程碑完成 |
-| [Li&Chat](https://github.com/Lzf07123/Li-Chat) | 基于 Li&Pass 的小圈子即时通讯 | FastAPI · WebSocket · WebRTC | 多里程碑交付 |
-| [Li&Design](https://github.com/Lzf07123/Li-Design) | Li& 系列可复用品牌/设计模板 | Markdown · CSS 令牌 | 模板仓库 |
-| [Li&Blog](../Li&Blog) | 博客 | 待定 | 待启动 |
-| Li&About | 本仓库：关于我 | Markdown | 持续更新 |
+1. 完成网络验收与标准虚拟机交付。
+2. 实践 KVM、QEMU、libvirt 和 noVNC，再深入 Ansible 与 Terraform。
+3. 搭建高可用 Kubernetes，实践 GitOps、监控与故障恢复，之后再做 OpenStack 和容灾演练。
 
-## 当前目标
+## 相关文档
 
-| 目标 | 说明 | 期限 |
-| --- | --- | --- |
-| 学习 | 容器云 + 私有云 / Shell / Python 脚本编写，达到就业级 | 6 个月内 |
-| 比赛 | 省赛拿奖 | 近期 |
-| 就业 | 求职就业 | 目标完成后 |
-| 项目 | 持续开发 Li& 系列，沉淀技术栈 | 长期 |
-
-## 路线图
-
-- 近期：完成容器云与私有云学习，达到就业级；省赛拿奖
-- 中期：启动并完善 Li&Blog，形成个人内容输出
-- 远期：独立完成容器化部署与运维，稳定求职就业
-
-## 仓库结构
-
-```text
-Li&About/
-├── README.md    # 个人主页（本文件）
-├── profile.md   # 详细画像与学习档案
-└── IDEA.md      # 仓库定位与发展思路
-```
-
-## 许可
+- [学习画像](profile.md)：学习目标、方式和资料偏好。
+- [仓库维护说明](IDEA.md)：文档分工、更新和公开前检查。
 
 © 2026 黎智锋。保留所有权利。
